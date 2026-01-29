@@ -1,0 +1,18 @@
+Description,name,Default.utility,User.Input,Live
+Utility of King's Stage 1,u_k1,0.65,NA,NA
+Utility of King's Stage 2,u_k2,0.53,NA,NA
+Utility of King's Stage 3,u_k3,0.41,NA,NA
+Utility of King's Stage 4a,u_k4a,0.27,NA,NA
+Utility of King's Stage 4b,u_k4b,0.27,NA,NA
+Utility during life extension,u_ext,0.851,NA,NA
+Utility of King's Stage 1 (caregiver),c_u_k1,0.86772,NA,NA
+Utility of King's Stage 2 (caregiver),c_u_k2,0.85846,NA,NA
+Utility of King's Stage 3 (caregiver),c_u_k3,238.69,NA,NA
+Utility of King's Stage 4a (caregiver),c_u_k4a,0.83105,NA,NA
+Utility of King's Stage 4b (caregiver),c_u_k4b,12.113619,NA,NA
+Disutility of King's Stage 1 (caregiver),d_u_k1,0.01228,NA,NA
+Disutility of King's Stage 2 (caregiver),d_u_k2,0.02154,NA,NA
+Disutility of King's Stage 3 (caregiver),d_u_k3,0.05332,NA,NA
+Disutility of King's Stage 4a (caregiver),d_u_k4a,0.04895,NA,NA
+Disutility of King's Stage 4b (caregiver),d_u_k4b,0.03627,NA,NA
+Disutility of bereavement (caregiver),d_u_berev,0.13,NA,NA

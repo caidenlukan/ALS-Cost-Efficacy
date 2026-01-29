@@ -1,0 +1,34 @@
+Description,name,Default.cost,User.Input,Live
+Hypothetical Treatment Cost,hyp_tx_cost,2000000,NA,NA
+Hypothetical Treatment Initiation Cost,hyp_tx_initiation_cost,989.28,NA,NA
+Riluzole Monthly Cost,rilu_monthly,531.9,NA,NA
+Oral edarvone Monthly Cost,edarv_monthly,3505.5,NA,NA
+Oral edarvone initial cost,c_oralE_i,4907.7,NA,NA
+IV edarvone initial cost,c_IVe_i,136.5,NA,NA
+IV edarvone maintenance cost,c_IVe_m,97.5,NA,NA
+Tofersen initial cost,c_AMX_i,28676.77,NA,NA
+Tofersen maintenance cost,c_AMX_m,15463.19857,NA,NA
+"Health care sector recurring monthly cost, King's Stage 1",c_hrmstg1,774.88,NA,NA
+"Health care sector recurring monthly cost, King's Stage 2",c_hrmstg2,1910.52,NA,NA
+"Health care sector recurring monthly cost, King's Stage 3",c_hrmstg3,2684.24,NA,NA
+"Health care sector recurring monthly cost, King's Stage 4a",c_hrmstg4a,3721.352767,NA,NA
+"Health care sector recurring monthly cost, King's Stage 4b",c_hrmstg4b,4700.247233,NA,NA
+"Health care sector transitional cost, King's Stage 1",c_htstg1,308.56,NA,NA
+"Health care sector transitional cost, King's Stage 2",c_htstg2,6331.28,NA,NA
+"Health care sector transitional cost, King's Stage 3",c_htstg3,14240.16,NA,NA
+"Health care sector transitional cost, King's Stage 4a",c_htstg4a,49414.02881,NA,NA
+"Health care sector transitional cost, King's Stage 4b",c_htstg4b,62412.29119,NA,NA
+"Societal recurring monthly cost, King's Stage 1",c_srmstg1,1590.36,NA,NA
+"Societal recurring monthly cost, King's Stage 2",c_srmstg2,4316.36,NA,NA
+"Societal recurring monthly cost, King's Stage 3",c_srmstg3,6362.6,NA,NA
+"Societal recurring monthly cost, King's Stage 4a",c_srmstg4a,9389.04,NA,NA
+"Societal recurring monthly cost, King's Stage 4b",c_srmstg4b,9389.04,NA,NA
+"Societal transitional cost, King's Stage 1",c_ststg1,308.56,NA,NA
+"Societal transitional cost, King's Stage 2",c_ststg2,6331.28,NA,NA
+"Societal transitional cost, King's Stage 3",c_ststg3,17447.56,NA,NA
+"Societal transitional cost, King's Stage 4a",c_ststg4a,68741.6,NA,NA
+"Societal transitional cost, King's Stage 4b",c_ststg4b,68741.6,NA,NA
+"Societal transitional cost, death",c_stdeath,8799.76,NA,NA
+Probability inpatient major headache ,p_headache,0.04379562,NA,NA
+Cost headache,c_headache,8206,NA,NA
+Cost immunotherapy CRISPR,c_immunotherapy,989.28,NA,NA
